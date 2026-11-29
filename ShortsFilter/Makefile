@@ -1,0 +1,15 @@
+# Built with Theos (needs a path without spaces): make package DEBUG=0 FINALPACKAGE=1
+DEBUG=0
+FINALPACKAGE=1
+ARCHS = arm64
+PACKAGE_VERSION = 0.2.0
+TARGET := iphone:clang:16.5:13.0
+
+include $(THEOS)/makefiles/common.mk
+
+TWEAK_NAME = ShortsFilter
+$(TWEAK_NAME)_FRAMEWORKS = UIKit Foundation
+$(TWEAK_NAME)_CFLAGS = -fobjc-arc
+$(TWEAK_NAME)_FILES = Tweak.x Rules.m Journal.m
+
+include $(THEOS_MAKE_PATH)/tweak.mk
