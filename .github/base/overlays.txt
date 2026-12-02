@@ -4,6 +4,7 @@
 #   ytplus : the PR's diff is applied to upstream's YTLite.bundle, whose touched *.lproj go into ytplus.deb
 # Each one drops out by itself once upstream has it (PR merged, or diff already present).
 # ShortsFilter is not listed: it ships as shortsfilter.deb at the repository root, injected like every *.deb.
+# FeedLock ships the same way (feedlock.deb), a workaround for dayanch96/YTLite#864: drop it once a release fixes it.
 tweak   PoomSmart/YTVideoOverlay            22   YTVideoOverlay           ytvo.deb
 tweak   PoomSmart/YouQuality                26   YouQuality               yq.deb
 tweak   PoomSmart/YouPiP                    141  YouPiP                   youpip.deb
