@@ -1,9 +1,0 @@
-Package: com.spidersnake.feedlock
-Name: FeedLock
-Version: 1.0.0
-Architecture: iphoneos-arm
-Description: Sérialise le filtre du fil de YouTube Plus 6.0 pour éviter un plantage au lancement (dayanch96/YTLite#864).
-Maintainer: SpiderSnakes
-Author: SpiderSnakes
-Section: Tweaks
-Depends: mobilesubstrate
