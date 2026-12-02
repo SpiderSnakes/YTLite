@@ -1,9 +1,0 @@
-Package: com.spidersnake.shortsfilter
-Name: ShortsFilter
-Version: 0.2.0
-Architecture: iphoneos-arm
-Description: Masque les Shorts partout sauf dans l'historique (complément de YouTube Plus).
-Maintainer: SpiderSnakes
-Author: SpiderSnakes
-Section: Tweaks
-Depends: mobilesubstrate

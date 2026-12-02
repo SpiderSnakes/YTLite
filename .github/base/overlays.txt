@@ -3,9 +3,10 @@
 #   tweak  : the PR's diff is applied to the tweak's clone, which is rebuilt into <deb>
 #   ytplus : the PR's diff is applied to upstream's YTLite.bundle, whose touched *.lproj go into ytplus.deb
 # Each one drops out by itself once upstream has it (PR merged, or diff already present).
-# ShortsFilter is not listed: it ships as shortsfilter.deb at the repository root, injected like every *.deb.
+# ShortsFilter (shortsfilter.deb, Hide Shorts without emptying the history) was dropped: YouTube Plus 6.0.1 fixes #850.
 # FeedLock (feedlock.deb, a workaround for dayanch96/YTLite#864) was dropped: YouTube Plus 6.0.1 fixes #864.
 tweak   PoomSmart/YouPiP                    141  YouPiP                   youpip.deb
 tweak   therealFoxster/DontEatMyContent     104  DontEatMyContent         demc.deb  ADDITIONAL_CFLAGS=-fcommon
 # ytplus dayanch96/YTLite 863: merged on 2026-12-02; upstream's own localization step now ships it.
+ytplus  dayanch96/YTLite                 865
 # YTVideoOverlay 22, YouQuality 26, Return-YouTube-Dislikes 94: merged on 2026-12-02; the tweaks are built from upstream's main branch, which has them.
