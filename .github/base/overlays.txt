@@ -5,9 +5,7 @@
 # Each one drops out by itself once upstream has it (PR merged, or diff already present).
 # ShortsFilter is not listed: it ships as shortsfilter.deb at the repository root, injected like every *.deb.
 # FeedLock ships the same way (feedlock.deb), a workaround for dayanch96/YTLite#864: drop it once a release fixes it.
-tweak   PoomSmart/YTVideoOverlay            22   YTVideoOverlay           ytvo.deb
-tweak   PoomSmart/YouQuality                26   YouQuality               yq.deb
 tweak   PoomSmart/YouPiP                    141  YouPiP                   youpip.deb
-tweak   PoomSmart/Return-YouTube-Dislikes   94   Return-YouTube-Dislikes  ryd.deb
 tweak   therealFoxster/DontEatMyContent     104  DontEatMyContent         demc.deb  ADDITIONAL_CFLAGS=-fcommon
 # ytplus dayanch96/YTLite 863: merged on 2026-12-02; upstream's own localization step now ships it.
+# YTVideoOverlay 22, YouQuality 26, Return-YouTube-Dislikes 94: merged on 2026-12-02; the tweaks are built from upstream's main branch, which has them.
